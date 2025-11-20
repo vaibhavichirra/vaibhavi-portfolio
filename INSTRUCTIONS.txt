@@ -1,0 +1,33 @@
+STEP-BY-STEP: How to push this portfolio to GitHub and enable GitHub Pages
+1. On GitHub.com create a new repository (public) named e.g. 'vaibhavi-portfolio'.
+2. Clone locally or upload files. If you are on this machine, run:
+   cd /mnt/data/vaibhavi-portfolio-github
+   ./deploy.sh
+   (When asked, replace the remote URL in deploy.sh with your repo URL)
+3. OR do manual commands:
+   cd /mnt/data/vaibhavi-portfolio-github
+   git init
+   git add .
+   git commit -m "Initial portfolio commit"
+   git remote add origin https://github.com/<YOUR_USERNAME>/<REPO_NAME>.git
+   git branch -M main
+   git push -u origin main
+4. Enable GitHub Pages:
+   - Go to your repo -> Settings -> Pages -> Source: Branch: main / root -> Save.
+   - Your site will be available at: https://<YOUR_USERNAME>.github.io/<REPO_NAME>/
+5. Optional: Configure a custom domain or update index.html and assets as needed.
+6. To keep the resume private: do NOT publish the 'resume' folder publicly. Instead, remove it from repo and share the PDF privately (or use a private repo).
+
+Files created in the project: [
+  "Vaibhavi_Chirra_Resume.pdf",
+  "Other_Resume_Faizan.docx",
+  "README.md",
+  "LICENSE",
+  "index.html",
+  "assets",
+  "reflections",
+  "resume",
+  "deploy.sh"
+]
+Local path to Vaibhavi resume (copied): resume/Vaibhavi_Chirra_Resume.pdf
+Original uploaded resume file path: /mnt/data/a2e80fe7-2f34-4691-9104-0db421d94abe.pdf
